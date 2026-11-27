@@ -5,8 +5,6 @@ End-to-end Credit Risk &amp; Loan Default Analysis dashboard built in Power BI u
 
 An end-to-end credit risk and portfolio analytics dashboard built in **Microsoft Power BI** to examine loan default drivers, portfolio exposure, and borrower risk profiles across loan grades, loan purposes, and home ownership categories.
 
-![Dashboard Preview](dashboard_preview.png)
-
 ## Project Overview
 This project analyzes consumer credit data (~32,581 initial rows cleaned down to ~28,495 valid records) to help identify high-risk borrower segments while balancing overall lending volume.
 
